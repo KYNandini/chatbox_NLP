@@ -1,0 +1,6 @@
+nltk
+spacy
+streamlit
+openai
+transformers
+torch
